@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b0d0f">
+<meta name="description" content="灰琥珀实验室小品展厅，收藏可以亲手触发的互动短篇。">
+<title>小品 · Greyamber Lab 灰琥珀实验室</title>
+<link rel="stylesheet" href="../style.css?v=cell1">
+<style>
+body{min-height:100vh;background:radial-gradient(ellipse at 50% 0,#251c18 0,#0b0d0f 68%)}
+.shorts-intro{padding:67px 0 38px}
+.shorts-intro h1{font-size:clamp(48px,6vw,78px);margin:14px 0 8px}
+.shorts-intro p{font-size:17px}
+.shorts-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.shorts-grid article,.shorts-grid article:first-child{grid-row:auto;min-height:clamp(310px,30vw,370px);padding:28px;justify-content:end}
+.shorts-grid article:first-child h3,.shorts-grid h3{font-size:clamp(27px,3vw,36px);margin:0 0 7px}
+.shorts-grid article:before{background:linear-gradient(transparent 25%,#070a0d18 42%,#070a0df2 100%)}
+.shorts-grid img{object-position:54% center}
+.shorts-grid p{font-size:16px;color:#d2dedc}
+@media(max-width:650px){nav .home-link{display:block;font-size:13px}.shorts-intro{padding:40px 0 27px}.shorts-intro p{font-size:15px}.shorts-grid{grid-template-columns:1fr;gap:12px}.shorts-grid article,.shorts-grid article:first-child{min-height:clamp(270px,62vw,350px);padding:20px}.shorts-grid p{font-size:14px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="brand" href="../"><svg width="36" height="38" viewBox="0 0 40 42" fill="none" stroke-width="3"><path stroke="#66e4ce" d="M34 11 20 3 4 12v18l16 9 16-9V19H20"/><path stroke="#ffb45a" d="m12 16 8-5 8 5M12 16v10l8 5 8-5"/></svg>Greyamber Lab<span>灰琥珀实验室</span></a><nav><a class="home-link" href="../#gallery">← 返回展厅</a></nav></div></header>
+<main class="wrap">
+<section class="shorts-intro">
+<div class="label">INTERACTIVE SHORTS</div>
+<h1>小品<span>。</span></h1>
+<p>轻触画面，让故事发生。</p>
+</section>
+<section class="shorts-grid" aria-label="小品展厅作品">
+<!-- 每件作品独占一个 article，同级目录放置项目文件。 -->
+<article class="cell-exhibit">
+<img src="./christmas/cover.webp" alt="">
+<h3><a href="./christmas/">平安夜，万物有灵<span class="enter-cell">进入场景 <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" aria-hidden="true"><path d="M3 10h14m-6-6 6 6-6 6"/></svg></span></a></h3>
+<p>点点圣诞树上的十二件饰品，唤醒雪夜里的魔法。</p>
+</article>
+</section>
+</main>
+<footer class="wrap">© Greyamber Lab · 灰琥珀实验室</footer>
+</body>
+</html>
